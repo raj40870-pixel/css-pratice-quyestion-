@@ -1,0 +1,6 @@
+box {
+  Width: 200px;
+  Height: 100px;
+  Border: 1px solid black;
+  Overflow: auto; 
+}

@@ -1,0 +1,6 @@
+P {
+  Color: blue;
+}
+ Body {
+Background-color: lightgrey;
+}

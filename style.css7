@@ -1,0 +1,7 @@
+A {
+  Text-decoration: none;
+}
+
+A:hover {
+  Text-decoration: wavy underline red; 
+}

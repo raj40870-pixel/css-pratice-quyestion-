@@ -1,0 +1,7 @@
+box {
+  Width: 250px;
+  Padding: 20px;
+  Border: 3px solid black;
+  Box-sizing: border-box;
+}
+

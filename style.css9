@@ -1,0 +1,5 @@
+card {
+  Padding: 10px 20px; /* top-bottom 10px, left-right 20px */
+  Margin: 15px 30px; /* top-bottom 15px, left-right 30px */
+  Border: 1px solid #ccc; /* Optional: for visibility */
+}

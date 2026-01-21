@@ -1,0 +1,9 @@
+p {
+  Color: rgb(255, 0, 0);
+}
+
+H1 {
+  Background-color: #000000;
+  Color: white; /* For better visibility */
+  Padding: 10px;
+}

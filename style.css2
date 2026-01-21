@@ -1,0 +1,5 @@
+box {
+  Width: 200px;
+  Height: 100px;
+  Background-color: lightblue;
+}
